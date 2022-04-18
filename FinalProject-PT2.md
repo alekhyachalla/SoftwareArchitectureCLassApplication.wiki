@@ -22,7 +22,7 @@
 * GitHub repository containing the C++ code 
 
 
-### Tested Approaches and Issues Documented
+### Tested Approaches and Issues Faced
 
 1. Tried to run the C++ code in the Jetbrains Rider IDE on the Jetbrains docker container. But, Faced MSBuild issues(screenshot below).
    So, we tried to utilize the Unreal Engine development for Rider which provides Cross-platform compatibility but ended up facing the same issue with the native build engine as well. 
