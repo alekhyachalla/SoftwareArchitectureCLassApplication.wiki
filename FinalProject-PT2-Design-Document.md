@@ -31,3 +31,11 @@
 
 
 So finally, the approach shifted towards CMake as mentioned in the High-Level Steps.
+
+
+# Google Tests
+
+Please refer to the directories SAtests and BindingTests
+(Please note that they only check some values in the existing functionality to make sure the same functionality is maintained in the Linux environment.)
+
+
