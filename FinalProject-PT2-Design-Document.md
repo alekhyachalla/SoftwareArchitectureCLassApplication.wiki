@@ -2,6 +2,9 @@
 
 ### High-Level Architecture Diagram
 
+![image](https://user-images.githubusercontent.com/41262678/163774154-7fb01924-7ce0-4dfc-a3e3-6aae6c116c8e.png)
+
+
 ### High-Level Steps 
 
 * Provision an Ubuntu Virtual Machine on AWS to test the building and debugging of the code.
@@ -20,3 +23,11 @@
 
 
 ### Tested Approaches and Issues Documented
+
+1. Tried to run the C++ code in the Jetbrains Rider IDE on the Jetbrains docker container. But, Faced MSBuild issues(screenshot below).
+   So, we tried to utilize the Unreal Engine development for Rider which provides Cross-platform compatibility but ended up facing the same issue with the native build engine as well. 
+
+![image](https://user-images.githubusercontent.com/41262678/163773278-e6b9bad2-2ef4-4354-8dd7-e250c4149774.png)
+
+
+So finally, the approach shifted towards CMake as mentioned in the High-Level Steps.
