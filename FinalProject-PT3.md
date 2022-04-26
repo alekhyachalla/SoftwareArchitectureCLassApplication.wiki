@@ -13,7 +13,8 @@ The following are some screenshots of the Unit Tests process:
 ![image](https://user-images.githubusercontent.com/41262678/165401211-7d75f80e-33be-431e-b144-fb4737a32603.png)
 
 2. Sample Unit Test running
-![image](https://user-images.githubusercontent.com/41262678/165401297-7686958c-82a9-4053-909b-5df8f6495196.png)
+![image](https://user-images.githubusercontent.com/41262678/165401866-c0d97290-0745-4e5c-8912-9561fcc96c87.png)
+
 
 3. The following is the successful build of the CoreUnitTest:
 ![image](https://user-images.githubusercontent.com/41262678/165401399-4c098fd7-f385-4e93-bdc7-cd8f94450fb4.png)
