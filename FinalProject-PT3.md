@@ -28,7 +28,7 @@ The following are some screenshots of the Unit Tests process:
 The Following requirements worked out:
 
 * We were able to convert the .sln file to CMakeLists.txt and also individual CMakeLists.txt files for each subdirectory
-* Successfully Installed Gtest on Ubuntu and were able to run Unit tests on Ubuntu Remote VM
+* Successfully Installed Gtest on Ubuntu and were able to run Unit tests on Ubuntu Remote VM. We utilized CoreUnitTest for testing.
 * Made changes to the Core and a few others like code changes and uninstalled Boost. 
 
 In conclusion, we faced issues with building the said Core. The following are the workarounds and solutions we tried:
