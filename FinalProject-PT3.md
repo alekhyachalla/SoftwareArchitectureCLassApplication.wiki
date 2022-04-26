@@ -2,10 +2,10 @@
 
 We have implemented the project according to the design documented in FinalProjectPT2. We have used Github and the source course repository and the source code needs to be cloned in the Remote Linux VM to build. We have predominantly focused on building the Google Tests and building Core and a few others.  We have performed and achieved the following. The issues faced during this process are also documented as follows:
 
-* Created an Ubuntu Virtual Machine on AWS (Required Requirement)
+* Created an Ubuntu Virtual Machine on AWS     (Required Requirement)
 * Installed the dependencies like packages and tools such as CMake, gtest, CLion, .NET SDK etc
-* We have utilized the CMake converter to convert the .sln files to CMakeLists.txt and also individual CMakeLists.txt files for each subdirectory. The CMake files have also been modified by us to enable a better build process and navigate issues when faced. (Requirements Desired )
-* Successfully Built UnitTest on both Linux and Windows Environments ( Required Requirement )
+* We have utilized the CMake converter to convert the .sln files to CMakeLists.txt and also individual CMakeLists.txt files for each subdirectory. The CMake files have also been modified by us to enable a better build process and navigate issues when faced.   (Desired Requirements)
+* Successfully Built UnitTest on both Linux and Windows Environments    ( Required Requirement )
 
 The following are some screenshots of the Unit Tests process:
 
