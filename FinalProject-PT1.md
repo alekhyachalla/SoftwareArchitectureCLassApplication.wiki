@@ -7,9 +7,9 @@ We estimate that the final project would take 60 hours to complete. ( The estima
 
 ### The following are the Requirements for Task 2 ( Making the product portable on Linux Systems )
 
-_Requirement 1 (REQUIRED) _– All code should build and compile on Windows as well as Unix.
+_Requirement 1 (REQUIRED) _– All code should build and compile on Windows as well as Unix. ( Edit: Main focus is to Build Unit Test and also Core as discussed in the Class )
 
-_Requirement 2 (REQUIRED) _– Implement 2 unit tests that use Google test, and ensure they can run on windows as well Unix
+_Requirement 2 (REQUIRED) _– Implement unit tests that use Google test, and ensure they can run on windows as well Unix (Ensure it builds)
 
 _Requirement 3 (REQUIRED)_ – Create a Linux VM on the public cloud and run the executable target on a Linux machine by adding a connection
 
