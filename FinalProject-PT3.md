@@ -31,6 +31,7 @@ In conclusion, we faced issues with building the said Core. The following are th
 * Also tried running the project with Cmake remote deploy on Linux VM on Visual Studio. This caused the same errors as well.
 
 So for Future work, we want to focus on successfully exporting the precompiled headers and also finding a workaround for the issues mentioned. 
+And We also give permission to use the GitHub repository
 
 
 
